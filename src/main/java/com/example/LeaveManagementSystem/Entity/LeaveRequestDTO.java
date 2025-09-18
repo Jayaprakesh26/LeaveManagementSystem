@@ -1,0 +1,17 @@
+package com.example.LeaveManagementSystem.Entity;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDate;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class LeaveRequestDTO {
+    private String leaveType;
+    private LocalDate startDate;
+    private LocalDate endDate;
+    private String reason;
+}
